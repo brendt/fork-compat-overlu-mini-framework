@@ -25,7 +25,6 @@
         "laminas/laminas-mime": "^2.7",
         "symfony/finder": "^5.1",
         "symfony/translation": "^5.1",
-        "symfony/polyfill-php80": "^1.15",
         "psr/container": "^1.0",
         "nesbot/carbon": "^2.36",
         "doctrine/inflector": "^2.0",
